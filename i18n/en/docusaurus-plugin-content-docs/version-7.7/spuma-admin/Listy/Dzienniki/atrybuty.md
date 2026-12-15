@@ -26,7 +26,7 @@ Using the standard correspondence log fields is recommended. Adding custom attri
 
 - `Visibility` - Specifies whether the attribute is visible in the web application.
 
-- `Type` - Attribute data type. A detailed description of the available types is provided in the [**Data Types**](/i18n/en/docusaurus-plugin-content-docs/version-7.7/spuma-admin/typy-danych) section.
+- `Type` - Attribute data type. A detailed description of the available types is provided in the [**Data Types**](/i18n/en/docusaurus-plugin-content-docs/version-7.7/spuma-admin/typy-danych.md) section.
 
 - `Format` - Regular expression (`regex`) used to validate the value.
 

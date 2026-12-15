@@ -18,7 +18,7 @@ Zakładka **Ogólne** zawiera podstawowe ustawienia słownika dynamicznego oraz 
 
 - `DBName` - Nazwa bazy danych używanej przez zapytanie.
 
-- `Ciąg połączenia` - Opcjonalny ciąg połączeniowy do zewnętrznej bazy danych. Jeżeli pole jest puste, używane jest bieżące połączenie systemowe SPUMA. Szczegółowy opis znajduje się w sekcji [Ciąg połączenia](/versioned_docs/version-7.7/Zaawansowane/ciag-polaczenia/).
+- `Ciąg połączenia` - Opcjonalny ciąg połączeniowy do zewnętrznej bazy danych. Jeżeli pole jest puste, używane jest bieżące połączenie systemowe SPUMA. Szczegółowy opis znajduje się w sekcji [Ciąg połączenia](/versioned_docs/version-7.7/Zaawansowane/ciag-polaczenia.md).
 
 - `Skrypt` - Zapytanie SQL pobierające wartości słownika. Zapytanie powinno zwracać dwie kolumny:
     - `value` - wartość pozycji słownika,

@@ -88,7 +88,7 @@ Algorithms can be used, among other things, for:
 
 Configure algorithms only when they are required by the process.
 
-A detailed configuration description is available in the [**Algorithms**](/i18n/en/docusaurus-plugin-content-docs/current/spuma-admin/Automatyzacja/Algorytmy/) documentation.
+A detailed configuration description is available in the [**Algorithms**](/i18n/en/docusaurus-plugin-content-docs/current/spuma-admin/Automatyzacja/Algorytmy/algorytmy.md) documentation.
 
 ## 6. Configure Triggers
 

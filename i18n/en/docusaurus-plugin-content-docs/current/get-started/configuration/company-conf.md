@@ -85,7 +85,7 @@ FROM COMPANIESDICTS
 
 A detailed description of the procedure is available in the documentation:
 
-[**APR_DICTIONARYVALUES**](/i18n/en/docusaurus-plugin-content-docs/current/database/Procedures/procedures-descr.md#procedura-apr_dictionaryvalues)
+[**APR_DICTIONARYVALUES**](/i18n/en/docusaurus-plugin-content-docs/current/database/Procedures/procedures-descr.md#apr_dictionaryvalues-procedure)
 
 :::note
 A system dictionary is configured correctly when:

@@ -90,7 +90,7 @@ Algorytmy mogą być wykorzystywane m.in. do:
 
 Konfiguruj algorytmy tylko wtedy, gdy są wymagane przez dany proces.
 
-Szczegółowy opis konfiguracji znajduje się w dokumentacji sekcji [**Algorytmy**](/versioned_docs/version-7.7/spuma-admin/Automatyzacja/Algorytmy/).
+Szczegółowy opis konfiguracji znajduje się w dokumentacji sekcji [**Algorytmy**](/versioned_docs/version-7.7/spuma-admin/Automatyzacja/Algorytmy/algorytmy.md).
 
 ## 6. Konfiguracja wyzwalaczy
 
